@@ -101,5 +101,5 @@ export const getTodayStory = () => api.get('/community-ai-commentaries');
 /** 인기 포토: 서버가 7일 → 30일 → 전체 순으로 찾고 없으면 null */
 export const getPopularPhoto = () => api.get('/posts/popular-photo');
 
-/** 오늘의 건강 팁: 관리자가 노출순서를 준 펫정보 글 */
+/** 오늘의 건강팁: 관리자가 지정한 펫정보 글, 빈 자리는 서버가 자동 선정(최대 3건) */
 export const getHealthTips = () => api.get('/posts/health-tips');

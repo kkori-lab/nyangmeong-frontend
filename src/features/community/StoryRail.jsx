@@ -9,7 +9,7 @@ import { useHealthTips, usePopularPhoto, useTodayStory } from './queries';
 const detailPath = (pstSn) =>
   generatePath(PATHS.COMMUNITY_POST_DETAIL, { pstSn });
 
-/** 오른쪽 레일: 오늘의 한마디 · 인기 포토 · 오늘의 건강 이야기 (1100px 이하는 목록 아래) */
+/** 오른쪽 레일: 오늘의 한마디 · 인기 포토 · 오늘의 건강팁 (1100px 이하는 목록 아래) */
 export default function StoryRail({ action }) {
   const { data: story } = useTodayStory();
   const { data: photo } = usePopularPhoto();
@@ -83,7 +83,7 @@ export default function StoryRail({ action }) {
           id="post-tip-title"
           className="text-lg font-bold tracking-[-0.01em] text-ink"
         >
-          오늘의 건강 이야기
+          오늘의 건강팁
         </h2>
         <ul className="mt-2">
           {tips?.map((tip) => (
